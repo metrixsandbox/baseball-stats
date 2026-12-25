@@ -25,7 +25,7 @@ If you prefer to run Metabase directly:
 java -jar metabase.jar
 ```
 
-The project includes database driver plugins in the `plugins/` directory for various backends (SQLite, PostgreSQL, MySQL, etc.).
+Metabase unpacks its bundled database drivers (SQLite, PostgreSQL, MySQL, etc.) into a `plugins/` directory beside the jar the first time it starts. That directory is not kept in Git.
 
 ## Initial Configuration
 
